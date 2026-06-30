@@ -1,51 +1,51 @@
-DerivedDataCache/
-# ======================================
-# Unreal Engine 5 .gitignore
-# ======================================
+# DerivedDataCache/
+# # ======================================
+# # Unreal Engine 5 .gitignore
+# # ======================================
 
-# Ignore generated folders
-Binaries/
-DerivedDataCache/
-Intermediate/
-Saved/
+# # Ignore generated folders
+# Binaries/
+# DerivedDataCache/
+# Intermediate/
+# Saved/
 
-# Visual Studio / Rider
-.vs/
-.idea/
+# # Visual Studio / Rider
+# .vs/
+# .idea/
 
-# macOS
-.DS_Store
+# # macOS
+# .DS_Store
 
-# Logs
-*.log
+# # Logs
+# *.log
 
-# Crash reports
-Crashes/
+# # Crash reports
+# Crashes/
 
-# Temporary files
-*.tmp
+# # Temporary files
+# *.tmp
 
-# Autosaves
-Saved/Autosaves/
-Saved/Backup/
+# # Autosaves
+# Saved/Autosaves/
+# Saved/Backup/
 
-# User-specific editor settings
-*.VC.db
-*.VC.opendb
+# # User-specific editor settings
+# *.VC.db
+# *.VC.opendb
 
-# Ignore compiled shaders
-DerivedDataCache/**
+# # Ignore compiled shaders
+# DerivedDataCache/**
 
-# Ignore packaged builds
-Build/*
+# # Ignore packaged builds
+# Build/*
 
-# Keep the folder if needed
-!Build/
+# # Keep the folder if needed
+# !Build/
 
-# Ignore local IDE settings
-.vscode/
+# # Ignore local IDE settings
+# .vscode/
 
-# Ignore generated project files
-*.sln
-*.xcodeproj
-*.xcworkspace
+# # Ignore generated project files
+# *.sln
+# *.xcodeproj
+# *.xcworkspace
